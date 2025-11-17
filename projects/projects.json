@@ -1,0 +1,23 @@
+[
+  {
+    "name": "E-commerce Website",
+    "desc": "Bài tập lớn môn Công nghệ phần mềm.",
+    "image": "pictureWebProject",
+    "category": "mern",
+    "links": {
+      "view": "https://lovefjve.github.io/CNPM_65HTTT-9/",
+      "code": "https://github.com/Lovefjve/CNPM_65HTTT-9"
+    }
+  },
+
+  {
+    "name": "Portfolio Website",
+    "desc": "Personal Portfolio Website. Don't Need Much Info About It, Just Scroll Down. You're Here Only!",
+    "image": "pictureWebPortfolio",
+    "category": "basicweb",
+    "links": {
+      "view": "http://127.0.0.1:5500/my-portfolio-final-main/index.html",
+      "code": "https://github.com/demian0711/my-portfolio-final"
+    }
+  }
+]
